@@ -49,3 +49,24 @@ The following list is the examples:
 - **Coastal Graph Distance**
 
 <a href="https://wangku.github.io/Visualizations/Maps/CoastalGraphDistance.html"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/Coastal.png" width="800" height="450"></a>
+---------------
+
+- **Population**
+
+<a href="https://wangku.github.io/Visualizations/Maps/Maps_population.html"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/Population.png" width="800" height="450"></a>
+-----------------
+
+- **Metropolitan Statistical Area**
+
+<a href="https://wangku.github.io/Visualizations/Maps/MSA.html"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/MSA.png" width="800" height="450"></a>
+----------------------
+
+- **Stacked Bar Chart**
+
+<a href="https://wangku.github.io/Visualizations/Practice/Stacked_Bar_Chart.html"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/StackedBar.png" width="800" height="450"></a>
+--------------------
+
+- **Radial Stacked Bar**
+
+<a href="https://wangku.github.io/Visualizations/Practice/Radial_Stacked_Bar_2nd.html"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/RadialBar2.png" width="450" height="450"></a>
+------------------
