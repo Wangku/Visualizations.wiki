@@ -1,5 +1,3 @@
-Welcome to the Visualizations wiki! 
-
 The following list is the examples:
 
 - **Nature Paper Visualization**
