@@ -27,4 +27,12 @@ The following list is the examples:
 <a href="https://wangku.github.io/Visualizations/TreeStructure/RadialTree.html"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/RadialTree.png" width="450" height="450"></a>
 ---------------------
 
+- **TreeMap**
 
+<a href="https://wangku.github.io/Visualizations/TreeStructure/TreeMap.html"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/TreeMap.png" width="450" height="450"></a>
+----------------
+
+- **TreeMap2**
+
+<a href="https://wangku.github.io/Visualizations/TreeStructure/TreeMap2.html"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/TreeMap2.png" width="450" height="450"></a>
+-----------------
