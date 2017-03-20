@@ -3,7 +3,7 @@ Welcome to the Visualizations wiki!
 The following list is the examples:
 
 - **Nature Paper Visualization**
-<a href="https://wangku.github.io/Visualizations/Maps/Maps_population.html" target="_blank"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/Nature.png" width="100" height="100"></a>
+<a href="https://wangku.github.io/Visualizations/Maps/Maps_population.html" target="_blank"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/Nature.png" width="500" height="500"></a>
 
 ----------
 
