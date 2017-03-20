@@ -4,10 +4,6 @@ The following list is the examples:
 
 <a href="https://wangku.github.io/Visualizations/1st project/NaturePaperVisualization.html"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/Nature.png" width="450" height="450"></a>
 
-----------
-
-- **Circle Packing**
-
 <a href="https://wangku.github.io/Visualizations/TreeStructure/CirclePacking.html"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/CirclePacking.png" width="450" height="450"></a>
 
 ---------
