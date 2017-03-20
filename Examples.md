@@ -39,3 +39,8 @@ The following list is the examples:
 - **Sunburst**
 
 <a href="https://wangku.github.io/Visualizations/TreeStructure/Sunburst.html"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/Sunburst.png" width="450" height="450"></a>
+----------------------
+
+- **Streaming Shapefile**
+
+<a href="https://wangku.github.io/Visualizations/Maps/Streaming shapefile.html"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/Streaming.png" width="450" height="450"></a>
