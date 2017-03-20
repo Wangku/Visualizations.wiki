@@ -3,7 +3,7 @@ Welcome to the Visualizations wiki!
 The following list is the examples:
 
 - **Nature Paper Visualization**
- [![Nature Paper](https://github.com/Wangku/Visualizations/blob/gh-pages/image/Nature.png =600x600)](https://wangku.github.io/Visualizations/1st%20project/NaturePaperVisualization.html)
+ [![Nature Paper](https://github.com/Wangku/Visualizations/blob/gh-pages/image/Nature.png){width:100px height:100px}](https://wangku.github.io/Visualizations/1st%20project/NaturePaperVisualization.html)
 ----------
 
 - **Circle Packing**
