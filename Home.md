@@ -1,3 +1,3 @@
-Welcome to the Visualizations wiki! The following is the examples:
-===================
+Welcome to the Visualizations wiki! 
+The following is the examples:
 
