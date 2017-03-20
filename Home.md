@@ -3,7 +3,8 @@ Welcome to the Visualizations wiki!
 The following list is the examples:
 
 - **Nature Paper Visualization**
- [![Nature Paper](https://github.com/Wangku/Visualizations/blob/gh-pages/image/Nature.png){:width="100px" height="100px"}](https://wangku.github.io/Visualizations/1st%20project/NaturePaperVisualization.html)
+<a href="https://wangku.github.io/Visualizations/Maps/Maps_population.html" target="_blank"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/Nature.png" width="100" height="100"></a>
+
 ----------
 
 - **Circle Packing**
