@@ -44,3 +44,8 @@ The following list is the examples:
 - **Streaming Shapefile**
 
 <a href="https://wangku.github.io/Visualizations/Maps/Streaming shapefile.html"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/Streaming.png" width="450" height="450"></a>
+------------------------
+
+- **Coastal Graph Distance**
+
+<a href="https://wangku.github.io/Visualizations/Maps/CoastalGraphDistance.html"><img src="https://github.com/Wangku/Visualizations/blob/gh-pages/image/Coastal.png" width="800" height="450"></a>
