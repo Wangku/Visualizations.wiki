@@ -3,7 +3,7 @@ The following is the examples:
 
 >- Nature Paper Visualization
 >----------
-> [![Nature Paper](./image/Nature.png)](./1st 20project/NaturePaperVisualization.html)
+> [![Nature Paper](https://github.com/Wangku/Visualizations/blob/gh-pages/image/Nature.png)](https://github.com/Wangku/Visualizations/blob/gh-pages/1st%20project/NaturePaperVisualization.html)
 > 
 >- Circile Packing
 >-------
